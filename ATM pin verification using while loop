@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main() {
+    int pin, entered;
+    int attempts = 0;
+    scanf("%d", &pin);
+    do {
+        scanf("%d", &entered);
+        attempts++;
+    } while (entered != pin && attempts < 3);
+    if (entered == pin)
+        printf("Access Granted in %d attempt(s)\n", attempts);
+    else
+        printf("Card Blocked\n");
+    return 0;
+}
